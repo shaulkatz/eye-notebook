@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="המסלול הסימפתטי לעין: שלושה נוירונים">
+<title>המסלול הסימפתטי לעין: שלושה נוירונים</title>
+<defs><marker id="hn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d2b2a"/></marker></defs>
+<rect width="720" height="470" fill="#fffefa"/>
+<path d="M470,30 C390,30 360,90 362,150 C364,190 380,215 400,230 L405,300 L470,320 L560,300 L560,260 C600,255 640,230 650,200 C660,170 660,130 640,100 C620,60 560,30 470,30 Z" fill="#faf6ee" stroke="#cbbfa8" stroke-width="1.5"/>
+<path d="M430,470 C430,400 470,372 520,372 C570,372 600,400 600,470" fill="#f2e3e3" stroke="#d8b4b4" stroke-width="1.5"/>
+<text x="515.0" y="440.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">קודקוד הריאה</text>
+<ellipse cx="610" cy="130" rx="22" ry="15" fill="#fff" stroke="#6d6458" stroke-width="1.5"/><circle cx="614" cy="130" r="6" fill="#111"/>
+<circle cx="480" cy="110" r="9" fill="#c0392b"/>
+<path d="M480,110 L470,200 L465,300 L462,350" stroke="#c0392b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="462" cy="350" r="7" fill="#d0731a"/>
+<path d="M462,350 C480,368 520,362 540,330 C552,305 548,270 545,250" stroke="#d0731a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="545" cy="250" r="8" fill="#7b4fa0"/>
+<path d="M560,300 C556,260 552,220 560,190 C568,165 590,150 604,138" stroke="#c9a8a8" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.6"/>
+<path d="M545,250 C550,215 562,185 580,165 C590,154 598,146 604,138" stroke="#7b4fa0" stroke-width="5" fill="none" stroke-linecap="round" marker-end="url(#hn)"/>
+<text x="570.0" y="222.0" direction="ltr" text-anchor="start" font-size="12" fill="#9a7b7b">ICA</text>
+<circle cx="455" cy="210" r="12" fill="#c0392b"/><text x="455" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<circle cx="515" cy="384" r="12" fill="#d0731a"/><text x="515" y="389" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<circle cx="585" cy="200" r="12" fill="#7b4fa0"/><text x="585" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<rect x="336" y="30" width="6" height="62" fill="#c0392b"/>
+<text x="325.0" y="46.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a" font-weight="700">1. מההיפותלמוס לחוט השדרה (C8–T2)</text>
+<text x="325.0" y="67.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">שבץ בגזע המוח (וולנברג), טרשת נפוצה,</text>
+<text x="325.0" y="85.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">פגיעה בחוט השדרה</text>
+<rect x="336" y="110" width="6" height="62" fill="#d0731a"/>
+<text x="325.0" y="126.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a" font-weight="700">2. מעל קודקוד הריאה לגנגליון בצוואר</text>
+<text x="325.0" y="147.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">גידול בקודקוד הריאה (Pancoast),</text>
+<text x="325.0" y="165.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">ניתוח או חבלה בחזה ובצוואר</text>
+<rect x="336" y="190" width="6" height="62" fill="#7b4fa0"/>
+<text x="325.0" y="206.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a" font-weight="700">3. לאורך עורק התרדמה הפנימי לעין</text>
+<text x="325.0" y="227.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">דיסקציה של עורק התרדמה (חריף וכואב),</text>
+<text x="325.0" y="245.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">סינוס קברנוזי</text>
+<rect x="20" y="290" width="320" height="120" rx="10" fill="#f4f1ea" stroke="#d8d1c2"/>
+<text x="325.0" y="318.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a" font-weight="700">הסימנים בצד הפגוע</text>
+<text x="325.0" y="344.0" direction="rtl" text-anchor="start" font-size="14" fill="#1d2b2a">אישון קטן (מיוזיס), בולט יותר בחושך</text>
+<text x="325.0" y="368.0" direction="rtl" text-anchor="start" font-size="14" fill="#1d2b2a">צניחה קלה של העפעף (שריר מילר)</text>
+<text x="325.0" y="392.0" direction="rtl" text-anchor="start" font-size="14" fill="#1d2b2a">ירידה בהזעה בפנים, בעיקר בנוירונים 1–2</text>
+</svg>

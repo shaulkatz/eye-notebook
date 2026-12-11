@@ -116,7 +116,7 @@
 <text x="182.0" y="152.5" direction="rtl" text-anchor="start" font-size="15" fill="#b03a2e" font-weight="600">עורק הרשתית המרכזי</text>
 <path d="M196,227 L190,227 L190,376 L196,376" fill="none" stroke="#7d3c98" stroke-width="2"/>
 <text x="182.0" y="297.5" direction="rtl" text-anchor="start" font-size="15" fill="#7d3c98" font-weight="600">שכבות חיצוניות:</text>
-<text x="182.0" y="316.5" direction="rtl" text-anchor="start" font-size="15" fill="#7d3c98" font-weight="600">מהדמית</text>
+<text x="182.0" y="316.5" direction="rtl" text-anchor="start" font-size="15" fill="#7d3c98" font-weight="600">מהכורואיד</text>
 <line x1="70" y1="350" x2="506" y2="350" stroke="#d62828" stroke-width="2.2" stroke-dasharray="7 5"/>
 <text x="182.0" y="408.0" direction="rtl" text-anchor="start" font-size="15" fill="#d62828" font-weight="700">היפרדות רשתית:</text>
 <text x="182.0" y="427.0" direction="rtl" text-anchor="start" font-size="15" fill="#d62828">נוזל נאסף בין</text>
@@ -135,7 +135,7 @@
 <line x1="500" y1="364" x2="518" y2="338" stroke="#5a6662" stroke-width="1.2"/>
 <text x="524.0" y="344.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">אפיתל פיגמנט (RPE)</text>
 <line x1="500" y1="420" x2="518" y2="404" stroke="#5a6662" stroke-width="1.2"/>
-<text x="524.0" y="410.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">דמית (Choroid)</text>
+<text x="524.0" y="410.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">כורואיד (Choroid)</text>
 <text x="524.0" y="429.0" direction="rtl" text-anchor="end" font-size="14" fill="#5e6e69">כלי דם</text>
 <line x1="500" y1="471" x2="518" y2="472" stroke="#5a6662" stroke-width="1.2"/>
 <text x="524.0" y="478.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">סקלרה</text>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 430" width="840" height="430" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="זווית פתוחה, בלוק אישוני ואירידוטומיה">
+<title>זווית פתוחה, בלוק אישוני ואירידוטומיה</title>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78b5"/></marker></defs>
+<rect width="840" height="430" fill="#fffefa"/>
+<path d="M578,330 L578,236 Q582,226 592,222 Q705,40 818,222 Q828,226 832,236 L832,330" fill="none" stroke="#8d8676" stroke-width="9" stroke-linejoin="round"/>
+<path d="M592,222 Q705,40 818,222" fill="none" stroke="#cfe8f1" stroke-width="8"/>
+<path d="M592,222 Q705,40 818,222" fill="none" stroke="#4f8aa0" stroke-width="1.2"/>
+<path d="M596,228 Q705,50 814,228 Z" fill="#e8f5fa"/>
+<ellipse cx="705" cy="292" rx="72" ry="36" fill="#e6edf8" stroke="#7586aa" stroke-width="1.4"/>
+<polygon points="585,246 615,262 589,292" fill="#b8705c" stroke="#7e4536" stroke-width="1"/>
+<polygon points="825,246 795,262 821,292" fill="#b8705c" stroke="#7e4536" stroke-width="1"/>
+<rect x="583" y="226" width="10" height="13" fill="#d9c7b6" stroke="#8d7a62" stroke-width="0.8"/>
+<line x1="583" y1="229" x2="593" y2="229" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="583" y1="233" x2="593" y2="233" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="583" y1="237" x2="593" y2="237" stroke="#8d7a62" stroke-width="0.6"/>
+<rect x="817" y="226" width="10" height="13" fill="#d9c7b6" stroke="#8d7a62" stroke-width="0.8"/>
+<line x1="817" y1="229" x2="827" y2="229" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="817" y1="233" x2="827" y2="233" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="817" y1="237" x2="827" y2="237" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="589" y1="242" x2="679" y2="253" stroke="#8b6a49" stroke-width="9" stroke-linecap="round"/>
+<line x1="821" y1="242" x2="731" y2="253" stroke="#8b6a49" stroke-width="9" stroke-linecap="round"/>
+<path d="M610,270 Q680,276 698,250 Q700,180 610,226" stroke="#2a78b5" stroke-width="2.6" fill="none" marker-end="url(#fl)"/>
+<path d="M800,270 Q730,276 712,250 Q710,180 800,226" stroke="#2a78b5" stroke-width="2.6" fill="none" marker-end="url(#fl)"/>
+<line x1="705.0" y1="98.0" x2="764.0" y2="64.8" stroke="#5a6662" stroke-width="1.2"/>
+<circle cx="705.0" cy="98.0" r="2.8" fill="#5a6662"/>
+<text x="770.0" y="70.0" direction="rtl" text-anchor="end" font-size="15" fill="#1d2b2a" font-weight="600">קרנית</text>
+<line x1="650.0" y1="248.0" x2="684.0" y2="154.8" stroke="#5a6662" stroke-width="1.2"/>
+<circle cx="650.0" cy="248.0" r="2.8" fill="#5a6662"/>
+<text x="690.0" y="160.0" direction="rtl" text-anchor="end" font-size="15" fill="#1d2b2a" font-weight="600">קשתית</text>
+<line x1="705.0" y1="310.0" x2="705.0" y2="343.0" stroke="#5a6662" stroke-width="1.2"/>
+<circle cx="705.0" cy="310.0" r="2.8" fill="#5a6662"/>
+<text x="705.0" y="360.0" direction="rtl" text-anchor="middle" font-size="15" fill="#1d2b2a" font-weight="600">עדשה</text>
+<line x1="822.0" y1="230.0" x2="806.0" y2="134.8" stroke="#5a6662" stroke-width="1.2"/>
+<circle cx="822.0" cy="230.0" r="2.8" fill="#5a6662"/>
+<text x="800.0" y="140.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a" font-weight="600">רשת הניקוז</text>
+<line x1="815.0" y1="272.0" x2="785.0" y2="335.0" stroke="#5a6662" stroke-width="1.2"/>
+<circle cx="815.0" cy="272.0" r="2.8" fill="#5a6662"/>
+<text x="785.0" y="352.0" direction="rtl" text-anchor="middle" font-size="15" fill="#1d2b2a" font-weight="600">גוף העטרה</text>
+<text x="705.0" y="390.0" direction="rtl" text-anchor="middle" font-size="18" fill="#1d2b2a" font-weight="700">זווית פתוחה</text>
+<text x="705.0" y="412.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">הנוזל עובר דרך האישון ומתנקז בזווית</text>
+<path d="M298,330 L298,236 Q302,226 312,222 Q425,40 538,222 Q548,226 552,236 L552,330" fill="none" stroke="#8d8676" stroke-width="9" stroke-linejoin="round"/>
+<path d="M312,222 Q425,40 538,222" fill="none" stroke="#cfe8f1" stroke-width="8"/>
+<path d="M312,222 Q425,40 538,222" fill="none" stroke="#4f8aa0" stroke-width="1.2"/>
+<path d="M316,228 Q425,50 534,228 Z" fill="#e8f5fa"/>
+<ellipse cx="425" cy="292" rx="72" ry="36" fill="#e6edf8" stroke="#7586aa" stroke-width="1.4"/>
+<polygon points="305,246 335,262 309,292" fill="#b8705c" stroke="#7e4536" stroke-width="1"/>
+<polygon points="545,246 515,262 541,292" fill="#b8705c" stroke="#7e4536" stroke-width="1"/>
+<rect x="303" y="226" width="10" height="13" fill="#d9c7b6" stroke="#8d7a62" stroke-width="0.8"/>
+<line x1="303" y1="229" x2="313" y2="229" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="303" y1="233" x2="313" y2="233" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="303" y1="237" x2="313" y2="237" stroke="#8d7a62" stroke-width="0.6"/>
+<rect x="537" y="226" width="10" height="13" fill="#d9c7b6" stroke="#8d7a62" stroke-width="0.8"/>
+<line x1="537" y1="229" x2="547" y2="229" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="537" y1="233" x2="547" y2="233" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="537" y1="237" x2="547" y2="237" stroke="#8d7a62" stroke-width="0.6"/>
+<path d="M308,236 Q345,170 399,256" fill="none" stroke="#8b6a49" stroke-width="9" stroke-linecap="round"/>
+<path d="M542,236 Q505,170 451,256" fill="none" stroke="#8b6a49" stroke-width="9" stroke-linecap="round"/>
+<path d="M321,242 Q347,196 389,252 Z" fill="#9fd0ea" opacity="0.7"/>
+<path d="M329,270 Q345,236 363,228" stroke="#2a78b5" stroke-width="2.4" fill="none" marker-end="url(#fl)"/>
+<path d="M529,242 Q503,196 461,252 Z" fill="#9fd0ea" opacity="0.7"/>
+<path d="M521,270 Q505,236 487,228" stroke="#2a78b5" stroke-width="2.4" fill="none" marker-end="url(#fl)"/>
+<g stroke="#c0392b" stroke-width="4" stroke-linecap="round"><line x1="414" y1="236" x2="436" y2="258"/><line x1="436" y1="236" x2="414" y2="258"/></g>
+<line x1="308.0" y1="232.0" x2="344.0" y2="134.8" stroke="#5a6662" stroke-width="1.2"/>
+<circle cx="308.0" cy="232.0" r="2.8" fill="#5a6662"/>
+<text x="350.0" y="140.0" direction="rtl" text-anchor="end" font-size="15" fill="#c0392b" font-weight="600">הזווית חסומה</text>
+<text x="425.0" y="390.0" direction="rtl" text-anchor="middle" font-size="18" fill="#1d2b2a" font-weight="700">בלוק אישוני וזווית סגורה</text>
+<text x="425.0" y="412.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">הנוזל נלכד מאחורי הקשתית ודוחף אותה קדימה</text>
+<path d="M18,330 L18,236 Q22,226 32,222 Q145,40 258,222 Q268,226 272,236 L272,330" fill="none" stroke="#8d8676" stroke-width="9" stroke-linejoin="round"/>
+<path d="M32,222 Q145,40 258,222" fill="none" stroke="#cfe8f1" stroke-width="8"/>
+<path d="M32,222 Q145,40 258,222" fill="none" stroke="#4f8aa0" stroke-width="1.2"/>
+<path d="M36,228 Q145,50 254,228 Z" fill="#e8f5fa"/>
+<ellipse cx="145" cy="292" rx="72" ry="36" fill="#e6edf8" stroke="#7586aa" stroke-width="1.4"/>
+<polygon points="25,246 55,262 29,292" fill="#b8705c" stroke="#7e4536" stroke-width="1"/>
+<polygon points="265,246 235,262 261,292" fill="#b8705c" stroke="#7e4536" stroke-width="1"/>
+<rect x="23" y="226" width="10" height="13" fill="#d9c7b6" stroke="#8d7a62" stroke-width="0.8"/>
+<line x1="23" y1="229" x2="33" y2="229" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="23" y1="233" x2="33" y2="233" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="23" y1="237" x2="33" y2="237" stroke="#8d7a62" stroke-width="0.6"/>
+<rect x="257" y="226" width="10" height="13" fill="#d9c7b6" stroke="#8d7a62" stroke-width="0.8"/>
+<line x1="257" y1="229" x2="267" y2="229" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="257" y1="233" x2="267" y2="233" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="257" y1="237" x2="267" y2="237" stroke="#8d7a62" stroke-width="0.6"/>
+<line x1="29" y1="242" x2="67" y2="246" stroke="#8b6a49" stroke-width="9" stroke-linecap="round"/>
+<line x1="81" y1="247" x2="119" y2="253" stroke="#8b6a49" stroke-width="9" stroke-linecap="round"/>
+<line x1="261" y1="242" x2="171" y2="253" stroke="#8b6a49" stroke-width="9" stroke-linecap="round"/>
+<path d="M54,272 Q76,262 74,236 Q66,212 38,226" stroke="#2a78b5" stroke-width="2.6" fill="none" marker-end="url(#fl)"/>
+<line x1="81.0" y1="247.0" x2="96.0" y2="144.8" stroke="#5a6662" stroke-width="1.2"/>
+<circle cx="81.0" cy="247.0" r="2.8" fill="#5a6662"/>
+<text x="102.0" y="150.0" direction="rtl" text-anchor="end" font-size="15" fill="#2a78b5" font-weight="600">חור קטן בקשתית</text>
+<text x="145.0" y="390.0" direction="rtl" text-anchor="middle" font-size="18" fill="#1d2b2a" font-weight="700">אחרי אירידוטומיה בלייזר</text>
+<text x="145.0" y="412.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">הנוזל עוקף את האישון, והקשתית חוזרת לאחור</text>
+<line x1="285" y1="20" x2="285" y2="420" stroke="#e2ddd2"/><line x1="565" y1="20" x2="565" y2="420" stroke="#e2ddd2"/>
+</svg>

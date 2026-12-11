@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="פגמי שדה ראייה בגלאוקומה">
+<title>פגמי שדה ראייה בגלאוקומה</title>
+<defs><clipPath id="vf600"><circle cx="600" cy="140" r="88"/></clipPath><clipPath id="vf360"><circle cx="360" cy="140" r="88"/></clipPath><clipPath id="vf120"><circle cx="120" cy="140" r="88"/></clipPath></defs>
+<rect width="720" height="330" fill="#fffefa"/>
+<circle cx="600" cy="140" r="88" fill="#f4f8fb" stroke="#555" stroke-width="1.4"/>
+<g clip-path="url(#vf600)" fill="#2b2f33"><ellipse cx="637.0" cy="143" rx="8" ry="11"/></g>
+<line x1="512" y1="140" x2="688" y2="140" stroke="#999" stroke-width="0.8"/><line x1="600" y1="52" x2="600" y2="228" stroke="#999" stroke-width="0.8"/>
+<circle cx="600" cy="140" r="3" fill="#c0392b"/>
+<text x="600.0" y="260.0" direction="rtl" text-anchor="middle" font-size="18" fill="#1d2b2a" font-weight="700">תקין</text>
+<text x="600.0" y="282.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">רק הכתם העיוור</text>
+<text x="514.0" y="60.0" direction="rtl" text-anchor="middle" font-size="12" fill="#5e6e69">אפי</text>
+<text x="686.0" y="60.0" direction="rtl" text-anchor="middle" font-size="12" fill="#5e6e69">רקתי</text>
+<circle cx="360" cy="140" r="88" fill="#f4f8fb" stroke="#555" stroke-width="1.4"/>
+<g clip-path="url(#vf360)" fill="#2b2f33"><ellipse cx="397.0" cy="143" rx="8" ry="11"/><path d="M272,140 L305.44,140 L301.92,115.36 L272,110.08 Z"/><path d="M397.8,118.0 A44.0,44.0 0 0 0 316.0,139 L330.1,139 A29.9,29.9 0 0 1 385.7,125.0 Z" opacity="0.85"/></g>
+<line x1="272" y1="140" x2="448" y2="140" stroke="#999" stroke-width="0.8"/><line x1="360" y1="52" x2="360" y2="228" stroke="#999" stroke-width="0.8"/>
+<circle cx="360" cy="140" r="3" fill="#c0392b"/>
+<text x="360.0" y="260.0" direction="rtl" text-anchor="middle" font-size="18" fill="#1d2b2a" font-weight="700">מוקדם</text>
+<text x="360.0" y="282.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">מדרגה אפית וכתם קשתי</text>
+<text x="274.0" y="60.0" direction="rtl" text-anchor="middle" font-size="12" fill="#5e6e69">אפי</text>
+<text x="446.0" y="60.0" direction="rtl" text-anchor="middle" font-size="12" fill="#5e6e69">רקתי</text>
+<circle cx="120" cy="140" r="88" fill="#f4f8fb" stroke="#555" stroke-width="1.4"/>
+<g clip-path="url(#vf120)" fill="#2b2f33"><rect x="32" y="52" width="176" height="176"/><circle cx="120" cy="140" r="15.0" fill="#f4f8fb"/><path d="M186.0,91.6 A88,88 0 0 1 186.0,188.4 Q174.6,140 186.0,91.6 Z" fill="#f4f8fb"/></g>
+<line x1="32" y1="140" x2="208" y2="140" stroke="#999" stroke-width="0.8"/><line x1="120" y1="52" x2="120" y2="228" stroke="#999" stroke-width="0.8"/>
+<circle cx="120" cy="140" r="3" fill="#c0392b"/>
+<text x="120.0" y="260.0" direction="rtl" text-anchor="middle" font-size="18" fill="#1d2b2a" font-weight="700">מתקדם</text>
+<text x="120.0" y="282.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">נשאר אי מרכזי ושארית רקתית</text>
+<text x="34.0" y="60.0" direction="rtl" text-anchor="middle" font-size="12" fill="#5e6e69">אפי</text>
+<text x="206.0" y="60.0" direction="rtl" text-anchor="middle" font-size="12" fill="#5e6e69">רקתי</text>
+<text x="360.0" y="318.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">שדה הראייה של עין ימין. הנזק מתחיל בהיקף ומכבד את הקו האופקי, ומרכז השדה נשמר עד שלב מאוחר</text>
+</svg>

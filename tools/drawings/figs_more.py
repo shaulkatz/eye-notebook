@@ -146,31 +146,36 @@ def pathway():
         if t3:
             s.heb(700, y + 22, t3, 'r', 14, SUB)
     s.add('<line x1="380" y1="20" x2="380" y2="600" stroke="#e2ddd2" stroke-width="1"/>')
+    s.heb(190, 612, 'המוח במבט מלמעלה', 'm', 13, SUB)
     save(s, 'visual-pathway', 'מסלול הראייה והחסרים בשדה לפי מקום הנגע')
 
 
 # ---------------------------------------------------------------- optic disc
 def disc():
-    s = Svg(640, 330)
+    s = Svg(640, 350)
     s.defs.append('<radialGradient id="fund" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#d9764a"/><stop offset="1" stop-color="#a8452a"/></radialGradient>')
     s.arrow_marker('dm', '#1d2b2a', 6)
-    for cx, cup, title in ((170, 26, 'תקין: C/D ≈ 0.3'), (470, 68, 'גלאוקומה: C/D ≈ 0.8')):
+    for cx, crx, cry, title in ((170, 24, 27, 'תקין: C/D ≈ 0.3'), (470, 56, 72, 'גלאוקומה: C/D ≈ 0.8')):
         s.add(f'<rect x="{cx-140}" y="15" width="280" height="260" rx="16" fill="url(#fund)"/>')
-        s.add(f'<circle cx="{cx}" cy="140" r="86" fill="#f1b48e" stroke="#e7a079" stroke-width="2"/>')
-        s.add(f'<circle cx="{cx+3}" cy="138" r="{cup}" fill="#fbe9c4"/>')
+        s.add(f'<ellipse cx="{cx}" cy="140" rx="80" ry="88" fill="#f1b48e" stroke="#e7a079" stroke-width="2"/>')
+        s.add(f'<ellipse cx="{cx}" cy="140" rx="{crx}" ry="{cry}" fill="#fbe9c4"/>')
+        vx = cx + crx * 0.55  # vessels leave on the nasal side of the cup
         for sg in (-1, 1):
-            for dx, col, w in ((-6, '#b3261e', 3.2), (6, '#7b1f1f', 4)):
-                x0 = cx + dx
-                bend = cup - 4
-                s.add(f'<path d="M{x0},{140+sg*4} L{x0},{140+sg*bend} C{x0-sg*0+dx*2},{140+sg*(bend+30)} {x0+dx*6},{140+sg*100} {x0+dx*12},{140+sg*128}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round"/>')
-        # dimension lines
-        s.add(f'<line x1="{cx-86}" y1="250" x2="{cx+86}" y2="250" stroke="#fff" stroke-width="2" marker-start="url(#dm)" marker-end="url(#dm)"/>')
-        s.add(f'<line x1="{cx+3-cup}" y1="138" x2="{cx+3+cup}" y2="138" stroke="#1d2b2a" stroke-width="1.8" marker-start="url(#dm)" marker-end="url(#dm)"/>')
-        s.en(cx + 3, 130 - (0 if cup > 40 else 0), 'Cup', 'm', 14, '#1d2b2a', 700)
-        s.en(cx, 268, 'Disc', 'm', 14, '#fff', 700)
-        s.heb(cx, 305, title, 'm', 19, INK, 700)
-    s.add('<line x1="122" y1="104" x2="92" y2="52" stroke="#fff" stroke-width="1.4"/>')
-    s.heb(44, 44, 'טבעת הסיבים (Rim)', 'l', 14, '#fff', 700)
+            for dx, col, w in ((-5, '#b3261e', 3.2), (5, '#7b1f1f', 4)):
+                x0 = vx + dx
+                y1 = 140 + sg * cry * 0.85
+                s.add(f'<path d="M{x0:.1f},{140+sg*3} L{x0:.1f},{y1:.1f} Q{x0+2:.1f},{140+sg*(cry+4):.1f} {x0+9:.1f},{140+sg*(cry+10):.1f} '
+                      f'L{x0+12:.1f},{140+sg*84} Q{x0+16:.1f},{140+sg*104} {x0+30+dx:.1f},{140+sg*118}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>')
+        s.add(f'<line x1="{cx}" y1="{140-cry}" x2="{cx}" y2="{140+cry}" stroke="#1d2b2a" stroke-width="1.6" marker-start="url(#dm)" marker-end="url(#dm)"/>')
+        s.en(cx - 8, 145, 'Cup', 'r', 14, '#1d2b2a', 700)
+        s.add(f'<line x1="{cx-140+18}" y1="{140-88}" x2="{cx-140+18}" y2="{140+88}" stroke="#fff" stroke-width="2" marker-start="url(#dm)" marker-end="url(#dm)"/>')
+        s.en(cx - 140 + 26, 268, 'Disc', 'l', 14, '#fff', 700)
+        s.heb(cx - 128, 32, 'רקתי', 'm', 12, '#fff')
+        s.heb(cx + 122, 32, 'אפי', 'm', 12, '#fff')
+        s.heb(cx, 300, title, 'm', 19, INK, 700)
+    s.heb(320, 330, 'בגלאוקומה השקע גדל בעיקר למעלה ולמטה, וכלי הדם נדחקים לצד האפי', 'm', 14, SUB)
+    s.add('<line x1="120" y1="100" x2="112" y2="62" stroke="#fff" stroke-width="1.4"/>')
+    s.heb(112, 56, 'טבעת הסיבים (Rim)', 'm', 13, '#fff', 700)
     save(s, 'optic-disc-cd', 'יחס Cup/Disc תקין ובגלאוקומה')
 
 

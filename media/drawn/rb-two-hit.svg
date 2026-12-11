@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 365" width="720" height="365" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="השערת שתי הפגיעות ברטינובלסטומה">
+<title>השערת שתי הפגיעות ברטינובלסטומה</title>
+<defs><marker id="th" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d2b2a"/></marker></defs>
+<rect width="720" height="365" fill="#fffefa"/>
+<text x="700.0" y="61.0" direction="rtl" text-anchor="start" font-size="18" fill="#1d2b2a" font-weight="700">תורשתית</text>
+<text x="700.0" y="83.0" direction="rtl" text-anchor="start" font-size="14" fill="#5e6e69">פגיעה אחת כבר בכל תאי הגוף מלידה</text>
+<circle cx="600" cy="121" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="592" y="112" width="6" height="18" rx="2" fill="#c0392b"/>
+<rect x="602" y="112" width="6" height="18" rx="2" fill="#2e8b57"/>
+<circle cx="558" cy="121" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="550" y="112" width="6" height="18" rx="2" fill="#c0392b"/>
+<rect x="560" y="112" width="6" height="18" rx="2" fill="#2e8b57"/>
+<circle cx="516" cy="121" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="508" y="112" width="6" height="18" rx="2" fill="#c0392b"/>
+<rect x="518" y="112" width="6" height="18" rx="2" fill="#2e8b57"/>
+<circle cx="474" cy="121" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="466" y="112" width="6" height="18" rx="2" fill="#c0392b"/>
+<rect x="476" y="112" width="6" height="18" rx="2" fill="#2e8b57"/>
+<line x1="450" y1="121" x2="418" y2="121" stroke="#1d2b2a" stroke-width="2" marker-end="url(#th)"/>
+<circle cx="300" cy="121" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="292" y="112" width="6" height="18" rx="2" fill="#c0392b"/>
+<rect x="302" y="112" width="6" height="18" rx="2" fill="#2e8b57"/>
+<circle cx="258" cy="121" r="17" fill="#f6d4d0" stroke="#c0392b" stroke-width="2.4"/>
+<rect x="250" y="112" width="6" height="18" rx="2" fill="#c0392b"/>
+<rect x="260" y="112" width="6" height="18" rx="2" fill="#c0392b"/>
+<circle cx="216" cy="121" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="208" y="112" width="6" height="18" rx="2" fill="#c0392b"/>
+<rect x="218" y="112" width="6" height="18" rx="2" fill="#2e8b57"/>
+<circle cx="174" cy="121" r="17" fill="#f6d4d0" stroke="#c0392b" stroke-width="2.4"/>
+<rect x="166" y="112" width="6" height="18" rx="2" fill="#c0392b"/>
+<rect x="176" y="112" width="6" height="18" rx="2" fill="#c0392b"/>
+<text x="300.0" y="165.0" direction="rtl" text-anchor="middle" font-size="14" fill="#1d2b2a">פגיעה שנייה במספר תאים: כמה גידולים, בשתי העיניים, בגיל צעיר. מורישים לצאצאים</text>
+<text x="700.0" y="211.0" direction="rtl" text-anchor="start" font-size="18" fill="#1d2b2a" font-weight="700">לא תורשתית</text>
+<text x="700.0" y="233.0" direction="rtl" text-anchor="start" font-size="14" fill="#5e6e69">שני עותקים תקינים בלידה</text>
+<circle cx="600" cy="271" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="592" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<rect x="602" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<circle cx="558" cy="271" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="550" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<rect x="560" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<circle cx="516" cy="271" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="508" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<rect x="518" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<circle cx="474" cy="271" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="466" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<rect x="476" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<line x1="450" y1="271" x2="418" y2="271" stroke="#1d2b2a" stroke-width="2" marker-end="url(#th)"/>
+<circle cx="300" cy="271" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="292" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<rect x="302" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<circle cx="258" cy="271" r="17" fill="#f6d4d0" stroke="#c0392b" stroke-width="2.4"/>
+<rect x="250" y="262" width="6" height="18" rx="2" fill="#c0392b"/>
+<rect x="260" y="262" width="6" height="18" rx="2" fill="#c0392b"/>
+<circle cx="216" cy="271" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="208" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<rect x="218" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<circle cx="174" cy="271" r="17" fill="#fbfaf6" stroke="#8d8676" stroke-width="1.2"/>
+<rect x="166" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<rect x="176" y="262" width="6" height="18" rx="2" fill="#2e8b57"/>
+<text x="300.0" y="315.0" direction="rtl" text-anchor="middle" font-size="14" fill="#1d2b2a">שתי פגיעות באותו תא: גידול אחד, בעין אחת, מאוחר יותר. לא מורישים</text>
+<line x1="20" y1="180" x2="700" y2="180" stroke="#e2ddd2"/>
+<rect x="140" y="343" width="8" height="14" rx="2" fill="#2e8b57"/>
+<text x="134.0" y="355.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">עותק תקין של RB1</text>
+<rect x="330" y="343" width="8" height="14" rx="2" fill="#c0392b"/>
+<text x="324.0" y="355.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">עותק פגוע</text>
+<circle cx="490" cy="350" r="9" fill="#f6d4d0" stroke="#c0392b" stroke-width="2"/>
+<text x="476.0" y="355.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">תא שהפך לגידול</text>
+</svg>

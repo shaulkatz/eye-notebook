@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" width="700" height="380" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="סיווג אנטומי של אובאיטיס">
+<title>סיווג אנטומי של אובאיטיס</title>
+
+<rect width="700" height="380" fill="#fffefa"/>
+<circle cx="200" cy="190" r="130" fill="#f7faf6" stroke="#8d8676" stroke-width="7"/>
+<path d="M 125.4,83.5 A121,121 0 1 1 125.4,296.5" fill="none" stroke="#7b4fa0" stroke-width="12" opacity="0.75" transform="translate(4 0)"/>
+<path d="M88,120 Q140,190 88,260 L130,290 Q190,190 130,90 Z" fill="#d0731a" opacity="0.35"/>
+<path d="M82,132 Q22,190 82,248 Z" fill="#c0392b" opacity="0.3"/>
+<path d="M82,132 Q22,190 82,248" fill="none" stroke="#4f8aa0" stroke-width="5"/>
+<line x1="81" y1="132" x2="83" y2="174" stroke="#8b6a49" stroke-width="6" stroke-linecap="round"/>
+<polygon points="92,130 104,108 108,132" fill="#b8705c" opacity="0.9"/>
+<line x1="81" y1="248" x2="83" y2="206" stroke="#8b6a49" stroke-width="6" stroke-linecap="round"/>
+<polygon points="92,250 104,272 108,248" fill="#b8705c" opacity="0.9"/>
+<ellipse cx="102" cy="190" rx="14" ry="40" fill="#e6edf8" stroke="#7586aa" stroke-width="1.2"/>
+<rect x="326" y="178" width="60" height="24" fill="#efdca6" stroke="#b49a58" transform="rotate(12 200 190)"/>
+<rect x="672" y="35" width="16" height="16" rx="3" fill="#c0392b" opacity="0.8"/>
+<text x="660.0" y="50.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a" font-weight="700">קדמית: הלשכה הקדמית, הקשתית וגוף העטרה. השכיחה ביותר</text>
+<text x="660.0" y="72.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">כאב, אודם, רגישות לאור, אישון קטן. HLA-B27, JIA</text>
+<rect x="672" y="113" width="16" height="16" rx="3" fill="#d0731a" opacity="0.8"/>
+<text x="660.0" y="128.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a" font-weight="700">אמצעית: הזגוגית וה־Pars plana</text>
+<text x="660.0" y="150.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">נקודות צפות, "כדורי שלג". טרשת נפוצה, סרקואידוזיס</text>
+<rect x="672" y="191" width="16" height="16" rx="3" fill="#7b4fa0" opacity="0.8"/>
+<text x="660.0" y="206.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a" font-weight="700">אחורית: הרשתית והכורואיד</text>
+<text x="660.0" y="228.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">טשטוש ונקודות צפות. טוקסופלסמה, CMV</text>
+<rect x="672" y="269" width="16" height="16" rx="3" fill="#555" opacity="1"/>
+<text x="660.0" y="284.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a" font-weight="700">פאנאובאיטיס: כל חלקי העין</text>
+<text x="660.0" y="306.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">בכצ׳ט, סרקואידוזיס, VKH</text>
+<text x="200.0" y="360.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">הסיווג לפי מקום הדלקת העיקרי (SUN)</text>
+</svg>
