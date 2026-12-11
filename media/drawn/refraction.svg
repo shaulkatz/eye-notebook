@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 600" width="660" height="600" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="מיופיה והיפרופיה ותיקונן">
+<title>מיופיה והיפרופיה ותיקונן</title>
+
+<rect width="660" height="600" fill="#fffefa"/>
+<text x="640.0" y="21.0" direction="rtl" text-anchor="start" font-size="19" fill="#1d2b2a" font-weight="700">אמטרופיה: ראייה תקינה</text>
+<text x="640.0" y="216.0" direction="rtl" text-anchor="start" font-size="19" fill="#1d2b2a" font-weight="700">מיופיה: קוצר ראייה</text>
+<text x="640.0" y="411.0" direction="rtl" text-anchor="start" font-size="19" fill="#1d2b2a" font-weight="700">היפרופיה: רוחק ראייה</text>
+<line x1="20" y1="190" x2="640" y2="190" stroke="#e2ddd2"/><line x1="20" y1="385" x2="640" y2="385" stroke="#e2ddd2"/>
+<ellipse cx="365" cy="105" rx="55" ry="50" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<path d="M313,83 Q300,105 313,127" fill="#cfe8f1" stroke="#4f8aa0" stroke-width="1.4"/>
+<path d="M365,55 A55,50 0 0 1 365,155" fill="none" stroke="#e7a64c" stroke-width="4"/>
+<line x1="190" y1="83" x2="310" y2="83" stroke="#d49a00" stroke-width="2"/>
+<line x1="310" y1="83" x2="420" y2="105" stroke="#d49a00" stroke-width="2"/>
+<line x1="190" y1="105" x2="310" y2="105" stroke="#d49a00" stroke-width="2"/>
+<line x1="310" y1="105" x2="420" y2="105" stroke="#d49a00" stroke-width="2"/>
+<line x1="190" y1="127" x2="310" y2="127" stroke="#d49a00" stroke-width="2"/>
+<line x1="310" y1="127" x2="420" y2="105" stroke="#d49a00" stroke-width="2"/>
+<circle cx="420" cy="105" r="4.5" fill="#c0392b"/>
+<text x="350.0" y="177.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">המוקד נופל בדיוק על הרשתית</text>
+<ellipse cx="538" cy="300" rx="68" ry="50" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<path d="M473,278 Q460,300 473,322" fill="#cfe8f1" stroke="#4f8aa0" stroke-width="1.4"/>
+<path d="M538,250 A68,50 0 0 1 538,350" fill="none" stroke="#e7a64c" stroke-width="4"/>
+<line x1="350" y1="278" x2="470" y2="278" stroke="#d49a00" stroke-width="2"/>
+<polyline points="470,278 566,300 604,308.7" fill="none" stroke="#d49a00" stroke-width="2"/>
+<line x1="350" y1="300" x2="470" y2="300" stroke="#d49a00" stroke-width="2"/>
+<polyline points="470,300 566,300 604,300.0" fill="none" stroke="#d49a00" stroke-width="2"/>
+<line x1="350" y1="322" x2="470" y2="322" stroke="#d49a00" stroke-width="2"/>
+<polyline points="470,322 566,300 604,291.3" fill="none" stroke="#d49a00" stroke-width="2"/>
+<circle cx="566" cy="300" r="4.5" fill="#c0392b"/>
+<text x="510.0" y="372.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">העין ארוכה: המוקד לפני הרשתית</text>
+<text x="510.0" y="242.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69" font-weight="700">בלי תיקון</text>
+<ellipse cx="218" cy="300" rx="68" ry="50" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<path d="M153,278 Q140,300 153,322" fill="#cfe8f1" stroke="#4f8aa0" stroke-width="1.4"/>
+<path d="M218,250 A68,50 0 0 1 218,350" fill="none" stroke="#e7a64c" stroke-width="4"/>
+<path d="M75,258 L95,258 Q87,300 95,342 L75,342 Q83,300 75,258 Z" fill="#dbe9f7" stroke="#4a6fa5" stroke-width="1.4"/>
+<line x1="30" y1="278" x2="85" y2="278" stroke="#d49a00" stroke-width="2"/>
+<line x1="85" y1="278" x2="150" y2="270.3" stroke="#d49a00" stroke-width="2"/>
+<line x1="150" y1="270.3" x2="286" y2="300" stroke="#d49a00" stroke-width="2"/>
+<line x1="30" y1="300" x2="85" y2="300" stroke="#d49a00" stroke-width="2"/>
+<line x1="85" y1="300" x2="150" y2="300.0" stroke="#d49a00" stroke-width="2"/>
+<line x1="150" y1="300.0" x2="286" y2="300" stroke="#d49a00" stroke-width="2"/>
+<line x1="30" y1="322" x2="85" y2="322" stroke="#d49a00" stroke-width="2"/>
+<line x1="85" y1="322" x2="150" y2="329.7" stroke="#d49a00" stroke-width="2"/>
+<line x1="150" y1="329.7" x2="286" y2="300" stroke="#d49a00" stroke-width="2"/>
+<circle cx="286" cy="300" r="4.5" fill="#c0392b"/>
+<text x="190.0" y="372.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">עדשת מינוס מפזרת את האור</text>
+<text x="190.0" y="242.0" direction="rtl" text-anchor="middle" font-size="14" fill="#2a78b5" font-weight="700">עם משקפיים</text>
+<ellipse cx="514" cy="495" rx="44" ry="46" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<path d="M473,473 Q460,495 473,517" fill="#cfe8f1" stroke="#4f8aa0" stroke-width="1.4"/>
+<path d="M514,449 A44,46 0 0 1 514,541" fill="none" stroke="#e7a64c" stroke-width="4"/>
+<line x1="350" y1="473" x2="470" y2="473" stroke="#d49a00" stroke-width="2"/>
+<line x1="470" y1="473" x2="558" y2="488.1" stroke="#d49a00" stroke-width="2"/>
+<line x1="558" y1="488.1" x2="598" y2="495" stroke="#d49a00" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="350" y1="495" x2="470" y2="495" stroke="#d49a00" stroke-width="2"/>
+<line x1="470" y1="495" x2="558" y2="495.0" stroke="#d49a00" stroke-width="2"/>
+<line x1="558" y1="495.0" x2="598" y2="495" stroke="#d49a00" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="350" y1="517" x2="470" y2="517" stroke="#d49a00" stroke-width="2"/>
+<line x1="470" y1="517" x2="558" y2="501.9" stroke="#d49a00" stroke-width="2"/>
+<line x1="558" y1="501.9" x2="598" y2="495" stroke="#d49a00" stroke-width="1.6" stroke-dasharray="4 4"/>
+<circle cx="598" cy="495" r="4.5" fill="#c0392b"/>
+<text x="520.0" y="565.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">העין קצרה: המוקד מאחורי הרשתית</text>
+<text x="520.0" y="437.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69" font-weight="700">בלי תיקון</text>
+<ellipse cx="194" cy="495" rx="44" ry="46" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<path d="M153,473 Q140,495 153,517" fill="#cfe8f1" stroke="#4f8aa0" stroke-width="1.4"/>
+<path d="M194,449 A44,46 0 0 1 194,541" fill="none" stroke="#e7a64c" stroke-width="4"/>
+<ellipse cx="85" cy="495" rx="9" ry="42" fill="#dbe9f7" stroke="#4a6fa5" stroke-width="1.4"/>
+<line x1="30" y1="473" x2="85" y2="473" stroke="#d49a00" stroke-width="2"/>
+<line x1="85" y1="473" x2="150" y2="479.6" stroke="#d49a00" stroke-width="2"/>
+<line x1="150" y1="479.6" x2="238" y2="495" stroke="#d49a00" stroke-width="2"/>
+<line x1="30" y1="495" x2="85" y2="495" stroke="#d49a00" stroke-width="2"/>
+<line x1="85" y1="495" x2="150" y2="495.0" stroke="#d49a00" stroke-width="2"/>
+<line x1="150" y1="495.0" x2="238" y2="495" stroke="#d49a00" stroke-width="2"/>
+<line x1="30" y1="517" x2="85" y2="517" stroke="#d49a00" stroke-width="2"/>
+<line x1="85" y1="517" x2="150" y2="510.4" stroke="#d49a00" stroke-width="2"/>
+<line x1="150" y1="510.4" x2="238" y2="495" stroke="#d49a00" stroke-width="2"/>
+<circle cx="238" cy="495" r="4.5" fill="#c0392b"/>
+<text x="200.0" y="565.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">עדשת פלוס מרכזת את האור</text>
+<text x="200.0" y="437.0" direction="rtl" text-anchor="middle" font-size="14" fill="#2a78b5" font-weight="700">עם משקפיים</text>
+</svg>

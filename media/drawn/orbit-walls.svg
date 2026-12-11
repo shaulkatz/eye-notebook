@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="קירות הארובה והפתחים בקודקוד">
+<title>קירות הארובה והפתחים בקודקוד</title>
+<defs><clipPath id="rim"><rect x="180" y="60" width="360" height="360" rx="80"/></clipPath><radialGradient id="deep" cx="0.550" cy="0.514" r="0.62"><stop offset="0" stop-color="#3a3029" stop-opacity="0.55"/><stop offset="0.35" stop-color="#3a3029" stop-opacity="0.18"/><stop offset="1" stop-color="#3a3029" stop-opacity="0"/></radialGradient></defs>
+<rect width="720" height="470" fill="#fffefa"/>
+<g clip-path="url(#rim)"><polygon points="180.0,60.0 540.0,60.0 378.0,245.0" fill="#ead8ae" stroke="#fff" stroke-width="1.5"/><polygon points="540.0,60.0 540.0,420.0 378.0,245.0" fill="#f1c2b8" stroke="#fff" stroke-width="1.5"/><polygon points="540.0,420.0 180.0,420.0 378.0,245.0" fill="#cfe0c6" stroke="#fff" stroke-width="1.5"/><polygon points="180.0,420.0 180.0,60.0 378.0,245.0" fill="#d5cfe8" stroke="#fff" stroke-width="1.5"/><rect x="180" y="60" width="360" height="360" fill="url(#deep)"/></g>
+<rect x="180" y="60" width="360" height="360" rx="80" fill="none" stroke="#8d7f6c" stroke-width="5"/>
+<path d="M352,226 C320,205 290,186 258,176" stroke="#2b2420" stroke-width="11" stroke-linecap="round" fill="none"/>
+<path d="M352,266 C322,292 292,316 262,330" stroke="#2b2420" stroke-width="7" stroke-linecap="round" fill="none"/>
+<circle cx="394" cy="222" r="13" fill="#2b2420"/>
+<text x="360.0" y="108.0" direction="rtl" text-anchor="middle" font-size="18" fill="#1d2b2a" font-weight="700">תקרה</text>
+<text x="360.0" y="128.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">פרונטלית, כנף קטנה של ספנואיד</text>
+<text x="468.0" y="236.0" direction="rtl" text-anchor="middle" font-size="17" fill="#1d2b2a" font-weight="700">קיר מדיאלי</text>
+<text x="468.0" y="255.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">אתמואיד, דמע</text>
+<text x="468.0" y="274.0" direction="rtl" text-anchor="middle" font-size="14" fill="#c0392b" font-weight="700">הדק ביותר</text>
+<text x="360.0" y="372.0" direction="rtl" text-anchor="middle" font-size="18" fill="#1d2b2a" font-weight="700">רצפה</text>
+<text x="360.0" y="391.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">מקסילה</text>
+<text x="360.0" y="408.0" direction="rtl" text-anchor="middle" font-size="14" fill="#c0392b" font-weight="700">נשברת ב־Blowout</text>
+<text x="236.0" y="238.0" direction="rtl" text-anchor="middle" font-size="16" fill="#1d2b2a" font-weight="700">קיר לטרלי</text>
+<text x="236.0" y="256.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">זיגומטית</text>
+<text x="236.0" y="274.0" direction="rtl" text-anchor="middle" font-size="13" fill="#5e6e69">החזק ביותר</text>
+<line x1="394.0" y1="222.0" x2="554.0" y2="144.1" stroke="#5a6662" stroke-width="1.2"/>
+<circle cx="394.0" cy="222.0" r="2.8" fill="#5a6662"/>
+<text x="560.0" y="150.0" direction="rtl" text-anchor="end" font-size="17" fill="#1d2b2a" font-weight="600">תעלת הראייה</text>
+<text x="560.0" y="170.0" direction="rtl" text-anchor="end" font-size="13" fill="#5e6e69">עצב 2 + העורק האופתלמי</text>
+<line x1="300.0" y1="195.0" x2="171.0" y2="144.1" stroke="#5a6662" stroke-width="1.2"/>
+<circle cx="300.0" cy="195.0" r="2.8" fill="#5a6662"/>
+<text x="165.0" y="150.0" direction="rtl" text-anchor="start" font-size="17" fill="#1d2b2a" font-weight="600">הסדק העליון</text>
+<text x="165.0" y="170.0" direction="rtl" text-anchor="start" font-size="13" fill="#5e6e69">עצבים 3, 4, 6 ו־V1</text>
+<line x1="300.0" y1="310.0" x2="171.0" y2="354.1" stroke="#5a6662" stroke-width="1.2"/>
+<circle cx="300.0" cy="310.0" r="2.8" fill="#5a6662"/>
+<text x="165.0" y="360.0" direction="rtl" text-anchor="start" font-size="17" fill="#1d2b2a" font-weight="600">הסדק התחתון</text>
+<text x="600.0" y="330.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">צד אפי</text>
+<text x="110.0" y="300.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">צד רקתי</text>
+<text x="360.0" y="30.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">ארובה ימנית, מבט מלפנים</text>
+</svg>

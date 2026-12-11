@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="יחס Cup/Disc תקין ובגלאוקומה">
+<title>יחס Cup/Disc תקין ובגלאוקומה</title>
+<defs><radialGradient id="fund" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#d9764a"/><stop offset="1" stop-color="#a8452a"/></radialGradient><marker id="dm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d2b2a"/></marker></defs>
+<rect width="640" height="330" fill="#fffefa"/>
+<rect x="30" y="15" width="280" height="260" rx="16" fill="url(#fund)"/>
+<circle cx="170" cy="140" r="86" fill="#f1b48e" stroke="#e7a079" stroke-width="2"/>
+<circle cx="173" cy="138" r="26" fill="#fbe9c4"/>
+<path d="M164,136 L164,118 C152,88 128,40 92,12" fill="none" stroke="#b3261e" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M176,136 L176,118 C188,88 212,40 248,12" fill="none" stroke="#7b1f1f" stroke-width="4" stroke-linecap="round"/>
+<path d="M164,144 L164,162 C152,192 128,240 92,268" fill="none" stroke="#b3261e" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M176,144 L176,162 C188,192 212,240 248,268" fill="none" stroke="#7b1f1f" stroke-width="4" stroke-linecap="round"/>
+<line x1="84" y1="250" x2="256" y2="250" stroke="#fff" stroke-width="2" marker-start="url(#dm)" marker-end="url(#dm)"/>
+<line x1="147" y1="138" x2="199" y2="138" stroke="#1d2b2a" stroke-width="1.8" marker-start="url(#dm)" marker-end="url(#dm)"/>
+<text x="173.0" y="130.0" direction="ltr" text-anchor="middle" font-size="14" fill="#1d2b2a" font-weight="700">Cup</text>
+<text x="170.0" y="268.0" direction="ltr" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">Disc</text>
+<text x="170.0" y="305.0" direction="rtl" text-anchor="middle" font-size="19" fill="#1d2b2a" font-weight="700">תקין: C/D ≈ 0.3</text>
+<rect x="330" y="15" width="280" height="260" rx="16" fill="url(#fund)"/>
+<circle cx="470" cy="140" r="86" fill="#f1b48e" stroke="#e7a079" stroke-width="2"/>
+<circle cx="473" cy="138" r="68" fill="#fbe9c4"/>
+<path d="M464,136 L464,76 C452,46 428,40 392,12" fill="none" stroke="#b3261e" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M476,136 L476,76 C488,46 512,40 548,12" fill="none" stroke="#7b1f1f" stroke-width="4" stroke-linecap="round"/>
+<path d="M464,144 L464,204 C452,234 428,240 392,268" fill="none" stroke="#b3261e" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M476,144 L476,204 C488,234 512,240 548,268" fill="none" stroke="#7b1f1f" stroke-width="4" stroke-linecap="round"/>
+<line x1="384" y1="250" x2="556" y2="250" stroke="#fff" stroke-width="2" marker-start="url(#dm)" marker-end="url(#dm)"/>
+<line x1="405" y1="138" x2="541" y2="138" stroke="#1d2b2a" stroke-width="1.8" marker-start="url(#dm)" marker-end="url(#dm)"/>
+<text x="473.0" y="130.0" direction="ltr" text-anchor="middle" font-size="14" fill="#1d2b2a" font-weight="700">Cup</text>
+<text x="470.0" y="268.0" direction="ltr" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">Disc</text>
+<text x="470.0" y="305.0" direction="rtl" text-anchor="middle" font-size="19" fill="#1d2b2a" font-weight="700">גלאוקומה: C/D ≈ 0.8</text>
+<line x1="122" y1="104" x2="92" y2="52" stroke="#fff" stroke-width="1.4"/>
+<text x="44.0" y="44.0" direction="rtl" text-anchor="end" font-size="14" fill="#fff" font-weight="700">טבעת הסיבים (Rim)</text>
+</svg>

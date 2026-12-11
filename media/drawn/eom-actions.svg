@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" width="640" height="470" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="השרירים החוץ־עיניים ובדיקת שמונת כיווני המבט">
+<title>השרירים החוץ־עיניים ובדיקת שמונת כיווני המבט</title>
+<defs><marker id="md0731a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d0731a"/></marker><marker id="m2f6fb0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fb0"/></marker><marker id="m2e8b57" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e8b57"/></marker></defs>
+<rect width="640" height="470" fill="#fffefa"/>
+<path d="M210,225 Q320,133 430,225 Q320,317 210,225 Z" fill="#fbfaf6" stroke="#6d6458" stroke-width="2"/>
+<circle cx="320" cy="225" r="38" fill="#7f9fb6" stroke="#4d6b80" stroke-width="1.5"/><circle cx="320" cy="225" r="14" fill="#1d1d1d"/>
+<line x1="274.0" y1="225.0" x2="170.0" y2="225.0" stroke="#d0731a" stroke-width="5" marker-end="url(#md0731a)"/>
+<text x="150.0" y="222.0" direction="ltr" text-anchor="end" font-size="17" fill="#d0731a" font-weight="700">Lateral rectus</text>
+<text x="150.0" y="243.0" direction="rtl" text-anchor="start" font-size="16" fill="#1d2b2a">ישר לטרלי · עצב 6</text>
+<line x1="366.0" y1="225.0" x2="470.0" y2="225.0" stroke="#2f6fb0" stroke-width="5" marker-end="url(#m2f6fb0)"/>
+<text x="490.0" y="222.0" direction="ltr" text-anchor="start" font-size="17" fill="#2f6fb0" font-weight="700">Medial rectus</text>
+<text x="490.0" y="243.0" direction="rtl" text-anchor="end" font-size="16" fill="#1d2b2a">ישר מדיאלי · עצב 3</text>
+<line x1="287.5" y1="192.5" x2="213.9" y2="118.9" stroke="#2f6fb0" stroke-width="5" marker-end="url(#m2f6fb0)"/>
+<text x="190.0" y="52.0" direction="ltr" text-anchor="middle" font-size="17" fill="#2f6fb0" font-weight="700">Superior rectus</text>
+<text x="190.0" y="73.0" direction="rtl" text-anchor="middle" font-size="16" fill="#1d2b2a">ישר עליון · עצב 3</text>
+<line x1="352.5" y1="192.5" x2="426.1" y2="118.9" stroke="#2f6fb0" stroke-width="5" marker-end="url(#m2f6fb0)"/>
+<text x="450.0" y="52.0" direction="ltr" text-anchor="middle" font-size="17" fill="#2f6fb0" font-weight="700">Inferior oblique</text>
+<text x="450.0" y="73.0" direction="rtl" text-anchor="middle" font-size="16" fill="#1d2b2a">אלכסוני תחתון · עצב 3</text>
+<line x1="287.5" y1="257.5" x2="213.9" y2="331.1" stroke="#2f6fb0" stroke-width="5" marker-end="url(#m2f6fb0)"/>
+<text x="190.0" y="386.0" direction="ltr" text-anchor="middle" font-size="17" fill="#2f6fb0" font-weight="700">Inferior rectus</text>
+<text x="190.0" y="407.0" direction="rtl" text-anchor="middle" font-size="16" fill="#1d2b2a">ישר תחתון · עצב 3</text>
+<line x1="352.5" y1="257.5" x2="426.1" y2="331.1" stroke="#2e8b57" stroke-width="5" marker-end="url(#m2e8b57)"/>
+<text x="450.0" y="386.0" direction="ltr" text-anchor="middle" font-size="17" fill="#2e8b57" font-weight="700">Superior oblique</text>
+<text x="450.0" y="407.0" direction="rtl" text-anchor="middle" font-size="16" fill="#1d2b2a">אלכסוני עליון · עצב 4</text>
+<text x="60.0" y="300.0" direction="rtl" text-anchor="middle" font-size="15" fill="#5e6e69" font-weight="600">רקתי</text>
+<text x="60.0" y="318.0" direction="ltr" text-anchor="middle" font-size="13" fill="#5e6e69">Temporal</text>
+<text x="580.0" y="300.0" direction="rtl" text-anchor="middle" font-size="15" fill="#5e6e69" font-weight="600">אפי</text>
+<text x="580.0" y="318.0" direction="ltr" text-anchor="middle" font-size="13" fill="#5e6e69">Nasal</text>
+<rect x="470" y="447" width="16" height="10" rx="2" fill="#2f6fb0"/>
+<text x="464.0" y="457.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a">עצב 3</text>
+<rect x="360" y="447" width="16" height="10" rx="2" fill="#2e8b57"/>
+<text x="354.0" y="457.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a">עצב 4</text>
+<rect x="250" y="447" width="16" height="10" rx="2" fill="#d0731a"/>
+<text x="244.0" y="457.0" direction="rtl" text-anchor="start" font-size="15" fill="#1d2b2a">עצב 6</text>
+<text x="320.0" y="20.0" direction="rtl" text-anchor="middle" font-size="14" fill="#5e6e69">עין ימין, מבט מול המטופל</text>
+</svg>

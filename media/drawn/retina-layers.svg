@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="שכבות הרשתית">
+<title>שכבות הרשתית</title>
+<defs><marker id="lt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4a017"/></marker><marker id="sg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7b4fa8"/></marker></defs>
+<rect width="700" height="520" fill="#fffefa"/>
+<rect x="232" y="50" width="268" height="30" fill="#f4e7c4"/>
+<rect x="232" y="80" width="268" height="45" fill="#f3ece0"/>
+<rect x="232" y="125" width="268" height="25" fill="#efe6d6"/>
+<rect x="232" y="150" width="268" height="55" fill="#f3ece0"/>
+<rect x="232" y="205" width="268" height="20" fill="#efe6d6"/>
+<rect x="232" y="225" width="268" height="37" fill="#f3ece0"/>
+<rect x="232" y="262" width="268" height="88" fill="#eef0f5"/>
+<rect x="232" y="350" width="268" height="28" fill="#8f6247"/>
+<rect x="232" y="378" width="268" height="4" fill="#5e4030"/>
+<rect x="232" y="382" width="268" height="70" fill="#ecc0b2"/>
+<rect x="232" y="452" width="268" height="38" fill="#f3efe6"/>
+<rect x="232" y="20" width="268" height="30" fill="#f7faf6"/>
+<circle cx="262" cy="412" r="13" fill="#c0392b" opacity="0.85"/>
+<circle cx="318" cy="428" r="9" fill="#7d3c98" opacity="0.85"/>
+<circle cx="362" cy="405" r="14" fill="#c0392b" opacity="0.85"/>
+<circle cx="418" cy="430" r="10" fill="#7d3c98" opacity="0.85"/>
+<circle cx="462" cy="410" r="12" fill="#c0392b" opacity="0.85"/>
+<circle cx="290" cy="440" r="6" fill="#c0392b" opacity="0.85"/>
+<circle cx="440" cy="444" r="6" fill="#c0392b" opacity="0.85"/>
+<rect x="233.0" y="352" width="28" height="24" rx="3" fill="#a06e4f" stroke="#5e4030" stroke-width="0.8"/><circle cx="247.0" cy="368" r="3.2" fill="#3b2418"/>
+<rect x="262.7" y="352" width="28" height="24" rx="3" fill="#a06e4f" stroke="#5e4030" stroke-width="0.8"/><circle cx="276.7" cy="368" r="3.2" fill="#3b2418"/>
+<rect x="292.4" y="352" width="28" height="24" rx="3" fill="#a06e4f" stroke="#5e4030" stroke-width="0.8"/><circle cx="306.4" cy="368" r="3.2" fill="#3b2418"/>
+<rect x="322.1" y="352" width="28" height="24" rx="3" fill="#a06e4f" stroke="#5e4030" stroke-width="0.8"/><circle cx="336.1" cy="368" r="3.2" fill="#3b2418"/>
+<rect x="351.8" y="352" width="28" height="24" rx="3" fill="#a06e4f" stroke="#5e4030" stroke-width="0.8"/><circle cx="365.8" cy="368" r="3.2" fill="#3b2418"/>
+<rect x="381.5" y="352" width="28" height="24" rx="3" fill="#a06e4f" stroke="#5e4030" stroke-width="0.8"/><circle cx="395.5" cy="368" r="3.2" fill="#3b2418"/>
+<rect x="411.2" y="352" width="28" height="24" rx="3" fill="#a06e4f" stroke="#5e4030" stroke-width="0.8"/><circle cx="425.2" cy="368" r="3.2" fill="#3b2418"/>
+<rect x="440.9" y="352" width="28" height="24" rx="3" fill="#a06e4f" stroke="#5e4030" stroke-width="0.8"/><circle cx="454.9" cy="368" r="3.2" fill="#3b2418"/>
+<rect x="470.6" y="352" width="28" height="24" rx="3" fill="#a06e4f" stroke="#5e4030" stroke-width="0.8"/><circle cx="484.6" cy="368" r="3.2" fill="#3b2418"/>
+<circle cx="244" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="240.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="244" y1="248" x2="244" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="261" cy="243" r="5" fill="#7a6aa8"/>
+<path d="M254,262 L268,262 L263.5,330 L258.5,330 Z" fill="#5f9ec4" stroke="#356f92" stroke-width="0.8"/><line x1="261" y1="248" x2="261" y2="262" stroke="#356f92" stroke-width="1.5"/>
+<circle cx="278" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="274.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="278" y1="248" x2="278" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="295" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="291.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="295" y1="248" x2="295" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="312" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="308.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="312" y1="248" x2="312" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="329" cy="243" r="5" fill="#7a6aa8"/>
+<path d="M322,262 L336,262 L331.5,330 L326.5,330 Z" fill="#5f9ec4" stroke="#356f92" stroke-width="0.8"/><line x1="329" y1="248" x2="329" y2="262" stroke="#356f92" stroke-width="1.5"/>
+<circle cx="346" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="342.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="346" y1="248" x2="346" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="363" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="359.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="363" y1="248" x2="363" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="380" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="376.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="380" y1="248" x2="380" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="397" cy="243" r="5" fill="#7a6aa8"/>
+<path d="M390,262 L404,262 L399.5,330 L394.5,330 Z" fill="#5f9ec4" stroke="#356f92" stroke-width="0.8"/><line x1="397" y1="248" x2="397" y2="262" stroke="#356f92" stroke-width="1.5"/>
+<circle cx="414" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="410.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="414" y1="248" x2="414" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="431" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="427.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="431" y1="248" x2="431" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="448" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="444.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="448" y1="248" x2="448" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="465" cy="243" r="5" fill="#7a6aa8"/>
+<path d="M458,262 L472,262 L467.5,330 L462.5,330 Z" fill="#5f9ec4" stroke="#356f92" stroke-width="0.8"/><line x1="465" y1="248" x2="465" y2="262" stroke="#356f92" stroke-width="1.5"/>
+<circle cx="482" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="478.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="482" y1="248" x2="482" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<circle cx="499" cy="243" r="5" fill="#7a6aa8"/>
+<rect x="495.5" y="262" width="7" height="86" rx="3" fill="#a597cf" stroke="#6c5d9c" stroke-width="0.8"/><line x1="499" y1="248" x2="499" y2="262" stroke="#6c5d9c" stroke-width="1.5"/>
+<line x1="252" y1="188" x2="244" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="252" y1="188" x2="261" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="252" y1="166" x2="262" y2="112" stroke="#9b8f7a" stroke-width="1.1"/>
+<ellipse cx="252" cy="177" rx="7" ry="11" fill="#d9a867" stroke="#9a6d32" stroke-width="0.9"/>
+<line x1="285" y1="188" x2="278" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="285" y1="188" x2="295" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="285" y1="166" x2="262" y2="112" stroke="#9b8f7a" stroke-width="1.1"/>
+<ellipse cx="285" cy="177" rx="7" ry="11" fill="#d9a867" stroke="#9a6d32" stroke-width="0.9"/>
+<line x1="318" y1="188" x2="312" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="318" y1="188" x2="329" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="318" y1="166" x2="314" y2="112" stroke="#9b8f7a" stroke-width="1.1"/>
+<ellipse cx="318" cy="177" rx="7" ry="11" fill="#d9a867" stroke="#9a6d32" stroke-width="0.9"/>
+<line x1="351" y1="188" x2="346" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="351" y1="188" x2="363" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="351" y1="166" x2="366" y2="112" stroke="#9b8f7a" stroke-width="1.1"/>
+<ellipse cx="351" cy="177" rx="7" ry="11" fill="#d9a867" stroke="#9a6d32" stroke-width="0.9"/>
+<line x1="384" y1="188" x2="380" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="384" y1="188" x2="397" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="384" y1="166" x2="366" y2="112" stroke="#9b8f7a" stroke-width="1.1"/>
+<ellipse cx="384" cy="177" rx="7" ry="11" fill="#d9a867" stroke="#9a6d32" stroke-width="0.9"/>
+<line x1="417" y1="188" x2="414" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="417" y1="188" x2="431" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="417" y1="166" x2="418" y2="112" stroke="#9b8f7a" stroke-width="1.1"/>
+<ellipse cx="417" cy="177" rx="7" ry="11" fill="#d9a867" stroke="#9a6d32" stroke-width="0.9"/>
+<line x1="450" y1="188" x2="448" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="450" y1="188" x2="465" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="450" y1="166" x2="470" y2="112" stroke="#9b8f7a" stroke-width="1.1"/>
+<ellipse cx="450" cy="177" rx="7" ry="11" fill="#d9a867" stroke="#9a6d32" stroke-width="0.9"/>
+<line x1="483" y1="188" x2="482" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="483" y1="188" x2="499" y2="238" stroke="#9b8f7a" stroke-width="1.1"/>
+<line x1="483" y1="166" x2="470" y2="112" stroke="#9b8f7a" stroke-width="1.1"/>
+<ellipse cx="483" cy="177" rx="7" ry="11" fill="#d9a867" stroke="#9a6d32" stroke-width="0.9"/>
+<path d="M262,94 L262,58.0 L232,58.0" fill="none" stroke="#c99a2e" stroke-width="2"/>
+<circle cx="262" cy="103" r="9.5" fill="#e0b54c" stroke="#9a7a22" stroke-width="1"/>
+<path d="M314,94 L314,62.5 L232,62.5" fill="none" stroke="#c99a2e" stroke-width="2"/>
+<circle cx="314" cy="103" r="9.5" fill="#e0b54c" stroke="#9a7a22" stroke-width="1"/>
+<path d="M366,94 L366,67.0 L232,67.0" fill="none" stroke="#c99a2e" stroke-width="2"/>
+<circle cx="366" cy="103" r="9.5" fill="#e0b54c" stroke="#9a7a22" stroke-width="1"/>
+<path d="M418,94 L418,71.5 L232,71.5" fill="none" stroke="#c99a2e" stroke-width="2"/>
+<circle cx="418" cy="103" r="9.5" fill="#e0b54c" stroke="#9a7a22" stroke-width="1"/>
+<path d="M470,94 L470,76.0 L232,76.0" fill="none" stroke="#c99a2e" stroke-width="2"/>
+<circle cx="470" cy="103" r="9.5" fill="#e0b54c" stroke="#9a7a22" stroke-width="1"/>
+<line x1="232" y1="50" x2="500" y2="50" stroke="#9a9488" stroke-width="1.4"/>
+<rect x="232" y="20" width="268" height="470" fill="none" stroke="#9a9488" stroke-width="1.2"/>
+<text x="366.0" y="41.0" direction="rtl" text-anchor="middle" font-size="15" fill="#5e6e69">זגוגית</text>
+<path d="M214,40 L214,320" stroke="#e8b923" stroke-width="7" fill="none" marker-end="url(#lt)"/>
+<text x="214.0" y="30.0" direction="rtl" text-anchor="middle" font-size="15" fill="#a07800" font-weight="700">האור</text>
+<path d="M472,300 L472,256 M492,196 L492,150 M482,120 L482,62" stroke="#7b4fa8" stroke-width="2.6" fill="none" marker-end="url(#sg)"/>
+<text x="482.0" y="44.0" direction="rtl" text-anchor="middle" font-size="14" fill="#7b4fa8" font-weight="700">האות</text>
+<path d="M196,52 L190,52 L190,223 L196,223" fill="none" stroke="#b03a2e" stroke-width="2"/>
+<text x="182.0" y="133.5" direction="rtl" text-anchor="start" font-size="15" fill="#b03a2e" font-weight="600">שכבות פנימיות:</text>
+<text x="182.0" y="152.5" direction="rtl" text-anchor="start" font-size="15" fill="#b03a2e" font-weight="600">עורק הרשתית המרכזי</text>
+<path d="M196,227 L190,227 L190,376 L196,376" fill="none" stroke="#7d3c98" stroke-width="2"/>
+<text x="182.0" y="297.5" direction="rtl" text-anchor="start" font-size="15" fill="#7d3c98" font-weight="600">שכבות חיצוניות:</text>
+<text x="182.0" y="316.5" direction="rtl" text-anchor="start" font-size="15" fill="#7d3c98" font-weight="600">מהדמית</text>
+<line x1="70" y1="350" x2="506" y2="350" stroke="#d62828" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="182.0" y="408.0" direction="rtl" text-anchor="start" font-size="15" fill="#d62828" font-weight="700">היפרדות רשתית:</text>
+<text x="182.0" y="427.0" direction="rtl" text-anchor="start" font-size="15" fill="#d62828">נוזל נאסף בין</text>
+<text x="182.0" y="446.0" direction="rtl" text-anchor="start" font-size="15" fill="#d62828">קולטני האור ל־RPE</text>
+<line x1="500" y1="65" x2="518" y2="58" stroke="#5a6662" stroke-width="1.2"/>
+<text x="524.0" y="64.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">סיבי העצב (NFL)</text>
+<text x="524.0" y="83.0" direction="rtl" text-anchor="end" font-size="14" fill="#5e6e69">הולכים לדיסקה</text>
+<line x1="500" y1="103" x2="518" y2="112" stroke="#5a6662" stroke-width="1.2"/>
+<text x="524.0" y="118.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">תאי גנגליון</text>
+<text x="524.0" y="137.0" direction="rtl" text-anchor="end" font-size="14" fill="#5e6e69">האקסונים = עצב הראייה</text>
+<line x1="500" y1="177" x2="518" y2="180" stroke="#5a6662" stroke-width="1.2"/>
+<text x="524.0" y="186.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">תאים ביפולריים</text>
+<line x1="500" y1="300" x2="518" y2="264" stroke="#5a6662" stroke-width="1.2"/>
+<text x="524.0" y="270.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">קולטני אור</text>
+<text x="524.0" y="289.0" direction="rtl" text-anchor="end" font-size="14" fill="#5e6e69">מקלות וקונוסים</text>
+<line x1="500" y1="364" x2="518" y2="338" stroke="#5a6662" stroke-width="1.2"/>
+<text x="524.0" y="344.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">אפיתל פיגמנט (RPE)</text>
+<line x1="500" y1="420" x2="518" y2="404" stroke="#5a6662" stroke-width="1.2"/>
+<text x="524.0" y="410.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">דמית (Choroid)</text>
+<text x="524.0" y="429.0" direction="rtl" text-anchor="end" font-size="14" fill="#5e6e69">כלי דם</text>
+<line x1="500" y1="471" x2="518" y2="472" stroke="#5a6662" stroke-width="1.2"/>
+<text x="524.0" y="478.0" direction="rtl" text-anchor="end" font-size="18" fill="#1d2b2a" font-weight="600">סקלרה</text>
+</svg>

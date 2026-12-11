@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" font-family="'Segoe UI', Arial, 'Noto Sans Hebrew', sans-serif" role="img" aria-label="בדיקת הפנס המתנדנד ו-RAPD">
+<title>בדיקת הפנס המתנדנד ו-RAPD</title>
+
+<rect width="640" height="450" fill="#fffefa"/>
+<text x="100.0" y="22.0" direction="rtl" text-anchor="middle" font-size="15" fill="#1d2b2a" font-weight="700">עין ימין</text>
+<text x="250.0" y="22.0" direction="rtl" text-anchor="middle" font-size="15" fill="#c0392b" font-weight="700">עין שמאל (פגועה)</text>
+<path d="M48,80 Q100,40 152,80 Q100,120 48,80 Z" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<circle cx="100" cy="80" r="20" fill="#7f9fb6" stroke="#4d6b80"/><circle cx="100" cy="80" r="6" fill="#111"/>
+<path d="M198,80 Q250,40 302,80 Q250,120 198,80 Z" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<circle cx="250" cy="80" r="20" fill="#7f9fb6" stroke="#4d6b80"/><circle cx="250" cy="80" r="6" fill="#111"/>
+<polygon points="92,148 108,148 126,96 74,96" fill="#ffd54a" opacity="0.55"/>
+<rect x="91" y="146" width="18" height="26" rx="3" fill="#555"/>
+<text x="625.0" y="76.0" direction="rtl" text-anchor="start" font-size="18" fill="#1d2b2a" font-weight="700">מאירים על העין הבריאה</text>
+<text x="625.0" y="100.0" direction="rtl" text-anchor="start" font-size="16" fill="#1d2b2a">שני האישונים מתכווצים</text>
+<line x1="20" y1="180" x2="620" y2="180" stroke="#e2ddd2"/>
+<path d="M48,225 Q100,185 152,225 Q100,265 48,225 Z" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<circle cx="100" cy="225" r="20" fill="#7f9fb6" stroke="#4d6b80"/><circle cx="100" cy="225" r="11" fill="#111"/>
+<path d="M198,225 Q250,185 302,225 Q250,265 198,225 Z" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<circle cx="250" cy="225" r="20" fill="#7f9fb6" stroke="#4d6b80"/><circle cx="250" cy="225" r="11" fill="#111"/>
+<polygon points="242,293 258,293 276,241 224,241" fill="#ffd54a" opacity="0.55"/>
+<rect x="241" y="291" width="18" height="26" rx="3" fill="#555"/>
+<text x="625.0" y="221.0" direction="rtl" text-anchor="start" font-size="18" fill="#1d2b2a" font-weight="700">מעבירים מהר לעין הפגועה</text>
+<text x="625.0" y="245.0" direction="rtl" text-anchor="start" font-size="16" fill="#c0392b">שני האישונים מתרחבים: זה RAPD</text>
+<line x1="20" y1="325" x2="620" y2="325" stroke="#e2ddd2"/>
+<path d="M48,370 Q100,330 152,370 Q100,410 48,370 Z" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<circle cx="100" cy="370" r="20" fill="#7f9fb6" stroke="#4d6b80"/><circle cx="100" cy="370" r="6" fill="#111"/>
+<path d="M198,370 Q250,330 302,370 Q250,410 198,370 Z" fill="#fbfaf6" stroke="#6d6458" stroke-width="1.6"/>
+<circle cx="250" cy="370" r="20" fill="#7f9fb6" stroke="#4d6b80"/><circle cx="250" cy="370" r="6" fill="#111"/>
+<polygon points="92,438 108,438 126,386 74,386" fill="#ffd54a" opacity="0.55"/>
+<rect x="91" y="436" width="18" height="26" rx="3" fill="#555"/>
+<text x="625.0" y="366.0" direction="rtl" text-anchor="start" font-size="18" fill="#1d2b2a" font-weight="700">חוזרים לעין הבריאה</text>
+<text x="625.0" y="390.0" direction="rtl" text-anchor="start" font-size="16" fill="#1d2b2a">שני האישונים שוב מתכווצים</text>
+<text x="625.0" y="274.0" direction="rtl" text-anchor="start" font-size="14" fill="#5e6e69">האות מהעין הפגועה חלש, ולכן המוח "חושב"</text>
+<text x="625.0" y="292.0" direction="rtl" text-anchor="start" font-size="14" fill="#5e6e69">שהאור נחלש</text>
+</svg>

@@ -135,14 +135,24 @@ function sectionBody(blocks){
   close();
   return output;
 }
+function figureHtml(f){
+  const credit=f.credit?(f.credit.page?'<small class="source credit"><a href="'+safe(f.credit.page)+'" target="_blank" rel="noopener">'+safe(f.credit.text)+'</a> · '+safe(f.credit.license)+'</small>':'<small class="source credit">'+safe(f.credit.text)+'</small>'):'';
+  return '<figure class="clinical-figure'+(f.drawn?' drawn':'')+'"><a href="'+safe(f.src)+'" target="_blank" rel="noopener" title="פתיחה בגודל מלא"><img src="'+safe(f.src)+'" alt="'+safe(f.title)+'" loading="lazy" decoding="async"></a><figcaption><strong>'+safe(f.title)+'</strong><span>'+safe(f.caption)+'</span>'+(f.slide?'<small class="source">מצגת הקורס · שקופית '+f.slide+'</small>':'')+credit+'</figcaption></figure>';
+}
 function figure(id){
-  return (chapters[activeTopic].figures?.[id] || []).map(f=>'<figure class="clinical-figure"><img src="'+safe(f.src)+'" alt="'+safe(f.title)+'" loading="lazy" decoding="async"><figcaption><strong>'+safe(f.title)+'</strong><span>'+safe(f.caption)+'</span>'+(f.slide?'<small class="source">מצגת הקורס · שקופית '+f.slide+'</small>':'')+(f.credit?'<small class="source credit"><a href="'+safe(f.credit.page)+'" target="_blank" rel="noopener">'+safe(f.credit.text)+'</a> · '+safe(f.credit.license)+'</small>':'')+'</figcaption></figure>').join('');
+  return (chapters[activeTopic].figures?.[id] || []).map(figureHtml).join('');
 }
 function readingSection(id,paragraphs){
-  // figureAfter: מספר הפסקאות שאחריהן ממוקם האיור (ברירת מחדל: בסוף הסעיף)
-  const after=chapters[activeTopic].figureAfter?.[id];
-  if(Number.isInteger(after))return sectionBody(paragraphs.slice(0,after))+figure(id)+sectionBody(paragraphs.slice(after));
-  return sectionBody(paragraphs)+figure(id);
+  // איור יכול לקבוע after: מספר הפסקאות שאחריהן הוא ממוקם. ברירת מחדל: figureAfter של הסעיף, ואם אין, סוף הסעיף
+  const figs=chapters[activeTopic].figures?.[id]||[];
+  const def=chapters[activeTopic].figureAfter?.[id];
+  const at=f=>Number.isInteger(f.after)?f.after:(Number.isInteger(def)?def:paragraphs.length);
+  let out='',start=0;
+  for(const cut of [...new Set(figs.map(at))].sort((a,b)=>a-b)){
+    out+=sectionBody(paragraphs.slice(start,cut))+figs.filter(f=>at(f)===cut).map(figureHtml).join('');
+    start=cut;
+  }
+  return out+sectionBody(paragraphs.slice(start));
 }
 function keyPointsBox(id){
   const points=keyPointsData[id];
